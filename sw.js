@@ -1,5 +1,5 @@
 const prefix='shell-'+self.registration.scope+'-';
-const version=prefix+'1aaa6e4a085a4b048468';
+const version=prefix+'5fe87de7850b29e6634d';
 const here=self.registration.scope;
 const list=['./','./base.css','./main.js','./a180.png','./a192.png','./a512.png','./manifest.webmanifest'].map(s=>new URL(s,here).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
