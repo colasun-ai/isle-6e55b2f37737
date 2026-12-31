@@ -1,0 +1,1 @@
+{"name":"私人空间","short_name":"私人空间","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#061733","theme_color":"#061733","lang":"zh-CN","icons":[{"src":"./a192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"./a512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
